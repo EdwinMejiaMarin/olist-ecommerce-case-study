@@ -35,13 +35,13 @@ Business rules: revenue, AOV and satisfaction use **delivered orders only**; `is
 | Metric | Value |
 |---|---:|
 | Orders placed / delivered | 99,441 / **96,478 (97.02%)** |
-| Delivered product revenue | **$13,221,498.11** |
-| Delivered freight | $2,198,275.64 (**16.63%** of product revenue) |
-| AOV (product only) | **$137.04** |
+| Delivered product revenue | **R$13,221,498.11** |
+| Delivered freight | R$2,198,275.64 (**16.63%** of product revenue) |
+| AOV (product only) | **R$137.04** |
 | Delivered customers | 93,358 |
 | Repeat customers | 2,801 (**3.00%**) |
 | Average review score | **4.16 / 5** |
-| Revenue growth in 2017 | ~**9x** (Jan $111.8K → Nov $987.8K) |
+| Revenue growth in 2017 | ~**9x** (Jan R$111.8K → Nov R$987.8K) |
 | Top 5 / top 10 category revenue share | **39.83% / 62.43%** |
 | SP share of revenue | **38.33%** (SP + RJ + MG = 63.4%) |
 | High-value one-time buyers | **37.7% of customers, 71.2% of revenue** |
@@ -66,9 +66,9 @@ Insights → recommendations
 
 ### 1. Growth came from order volume, not basket size
 
-- Jan 2017 **$111.8K** → Nov 2017 **$987.8K** (+52.4% MoM), nearly **9x** in one year.
-- Dec 2017 fell **-26.5%**; 2018 plateaued at **$0.83M–$0.98M** per month.
-- AOV stayed flat at **$124–$149** (average $137), and revenue tracked order volume almost 1:1. **Growth was volume-led.**
+- Jan 2017 **R$111.8K** → Nov 2017 **R$987.8K** (+52.4% MoM), nearly **9x** in one year.
+- Dec 2017 fell **-26.5%**; 2018 plateaued at **R$0.83M–R$0.98M** per month.
+- AOV stayed flat at **R$124–R$149** (average R$137), and revenue tracked order volume almost 1:1. **Growth was volume-led.**
 - *Action:* reactivate dormant buyers instead of relying only on new acquisition; investigate the 2018 plateau with cohort and marketing-channel data.
 
 ### 2. Revenue is concentrated by category, state and customer
@@ -81,12 +81,12 @@ Insights → recommendations
 
 | Category | Revenue | Orders | Avg review | Late % | Freight / price |
 |---|---:|---:|---:|---:|---:|
-| `bed_bath_table` | $1,023,434.76 | 9,272 | 3.92 | 8.40% | 19.72% |
-| `furniture_decor` | $711,927.69 | 6,307 | 3.95 | 8.43% | 23.65% |
-| `computers_accessories` | $888,724.61 | 6,530 | 3.99 | 7.77% | 16.20% |
-| `watches_gifts` | $1,166,176.98 | 5,495 | 4.07 | 8.28% | 8.42% |
-| `housewares` | $615,628.69 | 5,743 | 4.11 | 6.49% | 23.19% |
-| `auto` | $578,966.65 | 3,810 | 4.12 | 8.29% | 15.63% |
+| `bed_bath_table` | R$1,023,434.76 | 9,272 | 3.92 | 8.40% | 19.72% |
+| `furniture_decor` | R$711,927.69 | 6,307 | 3.95 | 8.43% | 23.65% |
+| `computers_accessories` | R$888,724.61 | 6,530 | 3.99 | 7.77% | 16.20% |
+| `watches_gifts` | R$1,166,176.98 | 5,495 | 4.07 | 8.28% | 8.42% |
+| `housewares` | R$615,628.69 | 5,743 | 4.11 | 6.49% | 23.19% |
+| `auto` | R$578,966.65 | 3,810 | 4.12 | 8.29% | 15.63% |
 
 - *Action:* prioritise logistics/supplier reviews for bulky home categories (`bed_bath_table`, `furniture_decor`, `housewares`), where high freight-to-price ratios coincide with delays and lower scores.
 
@@ -94,17 +94,17 @@ Insights → recommendations
 
 | State | Revenue | Share | Avg freight | Late % | Avg review |
 |---|---:|---:|---:|---:|---:|
-| SP | $5,067,633.16 | 38.33% | $17.33 | 5.89% | 4.25 |
-| RJ | $1,759,651.13 | 13.31% | $23.95 | 13.47% | 3.97 |
-| MG | $1,552,481.83 | 11.74% | $23.46 | 5.61% | 4.19 |
-| RS | $728,897.47 | 5.51% | $24.80 | 7.15% | 4.19 |
-| PR | $666,063.51 | 5.04% | $23.49 | 5.00% | 4.24 |
-| SC | $507,012.13 | 3.83% | $24.85 | 9.76% | 4.13 |
-| BA | $493,584.14 | 3.73% | $29.96 | 14.04% | 3.93 |
+| SP | R$5,067,633.16 | 38.33% | R$17.33 | 5.89% | 4.25 |
+| RJ | R$1,759,651.13 | 13.31% | R$23.95 | 13.47% | 3.97 |
+| MG | R$1,552,481.83 | 11.74% | R$23.46 | 5.61% | 4.19 |
+| RS | R$728,897.47 | 5.51% | R$24.80 | 7.15% | 4.19 |
+| PR | R$666,063.51 | 5.04% | R$23.49 | 5.00% | 4.24 |
+| SC | R$507,012.13 | 3.83% | R$24.85 | 9.76% | 4.13 |
+| BA | R$493,584.14 | 3.73% | R$29.96 | 14.04% | 3.93 |
 
-- *Action:* target **RJ and BA** (late rates 13.5% and 14.0%, reviews below 4.0), and review freight subsidies/partner selection outside the South-Southeast axis. PE had the highest average freight in the top 10 ($35.83, 22.66% of AOV).
+- *Action:* target **RJ and BA** (late rates 13.5% and 14.0%, reviews below 4.0), and review freight subsidies/partner selection outside the South-Southeast axis. PE had the highest average freight in the top 10 (R$35.83, 22.66% of AOV).
 
-**Payments (delivered orders):** credit card **78.46%** of value (3.50 installments on average), boleto 17.96%, voucher 2.22%, debit card 1.35%. Voucher tickets are much smaller ($62.45 vs $162.24 on credit card).
+**Payments (delivered orders):** credit card **78.46%** of value (3.50 installments on average), boleto 17.96%, voucher 2.22%, debit card 1.35%. Voucher tickets are much smaller (R$62.45 vs R$162.24 on credit card).
 
 ### 3. Retention is the biggest untapped lever
 
@@ -112,12 +112,12 @@ Insights → recommendations
 
 | RFM segment | Customers | % customers | Revenue | % revenue |
 |---|---:|---:|---:|---:|
-| Dormant High-Spenders | 20,687 | 22.16% | $5,537,802.53 | **41.88%** |
-| High-Value Recent (1x) | 14,520 | 15.55% | $3,877,788.42 | **29.33%** |
-| Hibernating / Lost (1x) | 33,646 | 36.04% | $1,872,321.53 | 14.16% |
-| Recent One-Time Buyers | 21,704 | 23.25% | $1,205,176.88 | 9.12% |
-| At-Risk Repeat | 1,592 | 1.71% | $401,757.89 | 3.04% |
-| Champions / Loyal Repeat | 1,209 | 1.30% | $326,650.86 | 2.47% |
+| Dormant High-Spenders | 20,687 | 22.16% | R$5,537,802.53 | **41.88%** |
+| High-Value Recent (1x) | 14,520 | 15.55% | R$3,877,788.42 | **29.33%** |
+| Hibernating / Lost (1x) | 33,646 | 36.04% | R$1,872,321.53 | 14.16% |
+| Recent One-Time Buyers | 21,704 | 23.25% | R$1,205,176.88 | 9.12% |
+| At-Risk Repeat | 1,592 | 1.71% | R$401,757.89 | 3.04% |
+| Champions / Loyal Repeat | 1,209 | 1.30% | R$326,650.86 | 2.47% |
 
 - *Action:* run **reactivation campaigns for Dormant High-Spenders** and **second-purchase offers for High-Value Recent (1x)** — together 37.7% of customers and 71.2% of revenue.
 
