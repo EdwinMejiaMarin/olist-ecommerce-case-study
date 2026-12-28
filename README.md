@@ -6,6 +6,8 @@
 ![SQL](https://img.shields.io/badge/SQL-Views%20%26%20KPI%20Queries-336791?logo=postgresql&logoColor=white)
 ![Jupyter](https://img.shields.io/badge/Jupyter-Notebook-F37626?logo=jupyter&logoColor=white)
 
+**Live demo:** [Open the interactive Olist dashboard](https://edwinmejiamarin.github.io/olist-ecommerce-case-study/) — revenue growth, delivery-delay satisfaction, category/state mix and payments (static GitHub Pages demo, no install required).
+
 ![Olist monthly revenue, AOV and MoM growth](images/monthly_revenue_aov.png)
 
 A **growth, retention and customer-experience case study** on the public Olist Brazilian marketplace dataset (99,441 orders, 2016–2018). The project loads raw CSVs into **PostgreSQL**, builds SQL analytical views, then uses Python (pandas, matplotlib, seaborn, scipy) for executive KPIs, RFM segmentation and a chi-square test linking delivery delays to customer satisfaction.
