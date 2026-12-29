@@ -1,6 +1,6 @@
 # Olist E-Commerce Case Study
 
-**English** | [Espa?ol](README.es.md)
+**English** | [Español](README.es.md)
 
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?logo=postgresql&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3.12-3776AB?logo=python&logoColor=white)
